@@ -13128,5 +13128,31 @@
     "start_date_local": "2026-11-28T14:28:41Z",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 6013.0,
+    "elevation_gain": 86.1,
+    "id": "21167343356",
+    "moving_time": 5216.0,
+    "name": "Afternoon Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-11-29T14:35:14Z",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 50871.9,
+    "elevation_gain": 382.0,
+    "id": "21168986076",
+    "moving_time": 5414.0,
+    "name": "Zwift - Building Climbs",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-11-29T07:58:06Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
