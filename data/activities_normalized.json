@@ -13154,5 +13154,18 @@
     "start_date_local": "2026-11-29T07:58:06Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-01",
+    "distance": 49008.6,
+    "elevation_gain": 442.0,
+    "id": "21191105810",
+    "moving_time": 5112.0,
+    "name": "Zwift - The Long Ride",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-01T07:26:49Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
