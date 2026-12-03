@@ -13167,5 +13167,31 @@
     "start_date_local": "2026-12-01T07:26:49Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 50146.6,
+    "elevation_gain": 230.0,
+    "id": "21205240357",
+    "moving_time": 4642.0,
+    "name": "Zwift - Pacer Group Ride with Yumi",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-02T09:15:32Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 54645.4,
+    "elevation_gain": 358.0,
+    "id": "21216201129",
+    "moving_time": 5295.0,
+    "name": "Zwift - Sub Threshold #4",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-03T07:22:15Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
