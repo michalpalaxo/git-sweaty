@@ -13193,5 +13193,18 @@
     "start_date_local": "2026-12-03T07:22:15Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 4184.0,
+    "elevation_gain": 56.4,
+    "id": "21238223426",
+    "moving_time": 4802.0,
+    "name": "Nuremberg Christkindlesmarkt \ud83c\udf84",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-05T11:17:52Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
