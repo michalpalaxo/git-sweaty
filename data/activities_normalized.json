@@ -13258,5 +13258,31 @@
     "start_date_local": "2026-12-10T07:26:47Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 2680.0,
+    "elevation_gain": 0.0,
+    "id": "21322303130",
+    "moving_time": 1380.0,
+    "name": "Evening Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-12T18:31:12Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21322824380",
+    "moving_time": 2852.0,
+    "name": "Evening HIIT",
+    "raw_activity_type": "Workout",
+    "raw_type": "HighIntensityIntervalTraining",
+    "start_date_local": "2026-12-12T19:08:28Z",
+    "type": "HighIntensityIntervalTraining",
+    "year": 2026
   }
 ]
