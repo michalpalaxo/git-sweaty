@@ -13284,5 +13284,18 @@
     "start_date_local": "2026-12-12T19:08:28Z",
     "type": "HighIntensityIntervalTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 45229.3,
+    "elevation_gain": 135.0,
+    "id": "21330072094",
+    "moving_time": 3942.0,
+    "name": "Zwift - Pacer Group Ride with Yumi",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-13T02:17:44Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
