@@ -13297,5 +13297,18 @@
     "start_date_local": "2026-12-13T02:17:44Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 51117.7,
+    "elevation_gain": 12.0,
+    "id": "21355664544",
+    "moving_time": 5137.0,
+    "name": "Zwift - Threshold Pyramid - Semi Finals",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-15T06:49:47Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
