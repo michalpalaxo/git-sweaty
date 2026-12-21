@@ -13362,5 +13362,18 @@
     "start_date_local": "2026-12-19T08:31:24Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-21",
+    "distance": 57352.7,
+    "elevation_gain": 399.0,
+    "id": "21422864303",
+    "moving_time": 5726.0,
+    "name": "Zwift - High Cadence Heaven",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-21T08:34:29Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
